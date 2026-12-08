@@ -5,9 +5,6 @@ library(tools)
 library(rvest)
 library(GregsOUPR6)
 
-# ask rsconnect to put RcppParallel in manifest
-if(requireNamespace("RcppParallel",quietly=TRUE)) { numThreads <- RcppParallel::defaultNumThreads() }
-
 # server
 shinyServer(function(input,output,session) {
 session$setCurrentTheme(bs_theme(bootswatch="spacelab",bg="#ddeeff",fg="#001122",success="#11aa88"))
